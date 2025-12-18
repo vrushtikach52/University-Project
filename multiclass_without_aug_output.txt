@@ -1,0 +1,138 @@
+['Class7.1', 'Class7.2', 'Class7.3']
+
+Counts per predicted class after mapping:
+Predicted_Class
+0    7776
+1    7294
+2     386
+Name: count, dtype: int64
+
+Class counts after balancing (before split):
+Predicted_Class
+2    7776
+0    7776
+1    7776
+Name: count, dtype: int64
+
+=== CNN Model ===
+
+CNN Trial 1/3
+Epoch [1/5] - Train Acc: 62.74%, Val Acc: 70.68%
+Epoch [2/5] - Train Acc: 81.05%, Val Acc: 75.33%
+Epoch [3/5] - Train Acc: 90.61%, Val Acc: 81.48%
+Epoch [4/5] - Train Acc: 96.66%, Val Acc: 80.67%
+Epoch [5/5] - Train Acc: 99.46%, Val Acc: 81.83%
+Test_Loss: 0.8631, Test_Accuracy: 81.83%, Time: 10.08 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1109  436   10]
+ [ 393 1153    9]
+ [   0    0 1556]]
+
+CNN Trial 2/3
+Epoch [1/5] - Train Acc: 62.24%, Val Acc: 74.09%
+Epoch [2/5] - Train Acc: 83.79%, Val Acc: 78.16%
+Epoch [3/5] - Train Acc: 92.58%, Val Acc: 81.25%
+Epoch [4/5] - Train Acc: 97.92%, Val Acc: 81.42%
+Epoch [5/5] - Train Acc: 98.99%, Val Acc: 81.68%
+Test_Loss: 0.8309, Test_Accuracy: 81.68%, Time: 9.81 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1052  498    5]
+ [ 346 1203    6]
+ [   0    0 1556]]
+
+CNN Trial 3/3
+Epoch [1/5] - Train Acc: 63.39%, Val Acc: 75.10%
+Epoch [2/5] - Train Acc: 83.98%, Val Acc: 80.84%
+Epoch [3/5] - Train Acc: 94.56%, Val Acc: 83.88%
+Epoch [4/5] - Train Acc: 98.36%, Val Acc: 82.60%
+Epoch [5/5] - Train Acc: 98.77%, Val Acc: 83.41%
+Test_Loss: 0.8431, Test_Accuracy: 83.41%, Time: 9.88 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1175  349   31]
+ [ 377 1161   17]
+ [   0    0 1556]]
+
+=== PiT Model ===
+
+PiT Trial 1/3
+Epoch [1/5] - Train Acc: 65.64%, Val Acc: 85.64%
+Epoch [2/5] - Train Acc: 89.77%, Val Acc: 90.78%
+Epoch [3/5] - Train Acc: 93.86%, Val Acc: 92.93%
+Epoch [4/5] - Train Acc: 95.76%, Val Acc: 94.73%
+Epoch [5/5] - Train Acc: 96.27%, Val Acc: 95.37%
+Test_Loss: 0.1390, Test_Accuracy: 95.37%, Time: 11.67 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1487   68    0]
+ [ 141 1407    7]
+ [   0    0 1556]]
+
+PiT Trial 2/3
+Epoch [1/5] - Train Acc: 70.12%, Val Acc: 81.65%
+Epoch [2/5] - Train Acc: 91.30%, Val Acc: 91.81%
+Epoch [3/5] - Train Acc: 94.40%, Val Acc: 92.93%
+Epoch [4/5] - Train Acc: 95.77%, Val Acc: 94.68%
+Epoch [5/5] - Train Acc: 96.63%, Val Acc: 94.49%
+Test_Loss: 0.1523, Test_Accuracy: 94.49%, Time: 11.92 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1498   56    1]
+ [ 183 1355   17]
+ [   0    0 1556]]
+
+PiT Trial 3/3
+Epoch [1/5] - Train Acc: 73.15%, Val Acc: 87.70%
+Epoch [2/5] - Train Acc: 91.21%, Val Acc: 93.36%
+Epoch [3/5] - Train Acc: 94.18%, Val Acc: 94.19%
+Epoch [4/5] - Train Acc: 95.87%, Val Acc: 95.01%
+Epoch [5/5] - Train Acc: 96.74%, Val Acc: 96.42%
+Test_Loss: 0.1095, Test_Accuracy: 96.42%, Time: 11.74 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1487   68    0]
+ [  97 1456    2]
+ [   0    0 1556]]
+
+=== DEiT Model ===
+
+DEiT Trial 1/3
+Epoch [1/5] - Train Acc: 66.15%, Val Acc: 80.75%
+Epoch [2/5] - Train Acc: 87.57%, Val Acc: 91.49%
+Epoch [3/5] - Train Acc: 91.86%, Val Acc: 92.11%
+Epoch [4/5] - Train Acc: 93.38%, Val Acc: 90.48%
+Epoch [5/5] - Train Acc: 94.67%, Val Acc: 91.75%
+Test_Loss: 0.2075, Test_Accuracy: 91.75%, Time: 12.43 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1365  190    0]
+ [ 189 1362    4]
+ [   0    2 1554]]
+
+DEiT Trial 2/3
+Epoch [1/5] - Train Acc: 60.19%, Val Acc: 72.89%
+Epoch [2/5] - Train Acc: 77.47%, Val Acc: 85.51%
+Epoch [3/5] - Train Acc: 86.81%, Val Acc: 90.51%
+Epoch [4/5] - Train Acc: 91.56%, Val Acc: 88.49%
+Epoch [5/5] - Train Acc: 94.26%, Val Acc: 90.81%
+Test_Loss: 0.2233, Test_Accuracy: 90.81%, Time: 12.10 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1416  139    0]
+ [ 288 1265    2]
+ [   0    0 1556]]
+
+DEiT Trial 3/3
+Epoch [1/5] - Train Acc: 61.62%, Val Acc: 66.12%
+Epoch [2/5] - Train Acc: 86.01%, Val Acc: 90.31%
+Epoch [3/5] - Train Acc: 91.87%, Val Acc: 91.96%
+Epoch [4/5] - Train Acc: 93.77%, Val Acc: 93.57%
+Epoch [5/5] - Train Acc: 94.51%, Val Acc: 90.63%
+Test_Loss: 0.2342, Test_Accuracy: 90.63%, Time: 12.31 seconds
+Labels: (4666,), Predictions: (4666,)
+
+ Confusion Matrix:  [[1333  222    0]
+ [ 173 1340   42]
+ [   0    0 1556]]

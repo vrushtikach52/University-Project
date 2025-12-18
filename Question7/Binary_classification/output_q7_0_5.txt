@@ -1,0 +1,132 @@
+Class 7.1 Shape: (8436, 5)
+Class 7.2 Shape: (8069, 5)
+Class 7.3 Shape: (579, 5)
+
+Filtered Data Class Counts:
+ converted_class
+0    8000
+1    8000
+Name: count, dtype: int64
+
+=== CNN Model ===
+
+ 1/3
+Epoch [1/5], Train_Loss: 4.5903, Train_Accuracy: 51.04%, Time: 51.55 seconds
+Epoch [2/5], Train_Loss: 0.6847, Train_Accuracy: 55.51%, Time: 41.24 seconds
+Epoch [3/5], Train_Loss: 0.6415, Train_Accuracy: 61.97%, Time: 39.98 seconds
+Epoch [4/5], Train_Loss: 0.5334, Train_Accuracy: 71.21%, Time: 39.01 seconds
+Epoch [5/5], Train_Loss: 0.3695, Train_Accuracy: 81.82%, Time: 39.90 seconds
+Test_Loss: 1.1667, Test_Accuracy: 52.47%, Time: 11.39 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[920 684]
+ [837 759]]
+  CNN Trial-1 | Train Acc Mean: 64.31, Std: 11.08 | Loss Mean: 1.3639, Std: 1.6169
+
+ 2/3
+Epoch [1/5], Train_Loss: 4.6778, Train_Accuracy: 51.64%, Time: 38.52 seconds
+Epoch [2/5], Train_Loss: 0.6846, Train_Accuracy: 56.74%, Time: 38.21 seconds
+Epoch [3/5], Train_Loss: 0.6136, Train_Accuracy: 65.45%, Time: 39.55 seconds
+Epoch [4/5], Train_Loss: 0.4536, Train_Accuracy: 77.29%, Time: 39.67 seconds
+Epoch [5/5], Train_Loss: 0.2763, Train_Accuracy: 88.18%, Time: 38.53 seconds
+Test_Loss: 1.2422, Test_Accuracy: 52.91%, Time: 8.10 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[742 862]
+ [645 951]]
+  CNN Trial-2 | Train Acc Mean: 67.86, Std: 13.37 | Loss Mean: 1.3412, Std: 1.6742
+
+ 3/3
+Epoch [1/5], Train_Loss: 3.3778, Train_Accuracy: 49.76%, Time: 37.55 seconds
+Epoch [2/5], Train_Loss: 0.6983, Train_Accuracy: 53.68%, Time: 39.71 seconds
+Epoch [3/5], Train_Loss: 0.6750, Train_Accuracy: 57.76%, Time: 37.96 seconds
+Epoch [4/5], Train_Loss: 0.6407, Train_Accuracy: 62.37%, Time: 37.25 seconds
+Epoch [5/5], Train_Loss: 0.5363, Train_Accuracy: 70.88%, Time: 35.98 seconds
+Test_Loss: 0.8840, Test_Accuracy: 52.38%, Time: 7.07 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[859 745]
+ [779 817]]
+  CNN Trial-3 | Train Acc Mean: 58.89, Std: 7.32 | Loss Mean: 1.1856, Std: 1.0975
+
+=== PiT Model ===
+
+ 1/3
+Epoch [1/5], Train_Loss: 0.6890, Train_Accuracy: 57.42%, Time: 45.05 seconds
+Epoch [2/5], Train_Loss: 0.6620, Train_Accuracy: 60.30%, Time: 44.45 seconds
+Epoch [3/5], Train_Loss: 0.5174, Train_Accuracy: 73.46%, Time: 43.89 seconds
+Epoch [4/5], Train_Loss: 0.2458, Train_Accuracy: 89.87%, Time: 46.96 seconds
+Epoch [5/5], Train_Loss: 0.1693, Train_Accuracy: 92.95%, Time: 47.25 seconds
+Test_Loss: 0.1725, Test_Accuracy: 93.16%, Time: 9.54 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[1572   32]
+ [ 187 1409]]
+  PiT Trial-1 | Train Acc Mean: 74.80, Std: 14.63 | Loss Mean: 0.4567, Std: 0.2130
+
+ 2/3
+Epoch [1/5], Train_Loss: 0.1425, Train_Accuracy: 94.22%, Time: 46.88 seconds
+Epoch [2/5], Train_Loss: 0.1219, Train_Accuracy: 95.02%, Time: 45.28 seconds
+Epoch [3/5], Train_Loss: 0.0994, Train_Accuracy: 96.20%, Time: 45.36 seconds
+Epoch [4/5], Train_Loss: 0.0745, Train_Accuracy: 97.26%, Time: 44.65 seconds
+Epoch [5/5], Train_Loss: 0.0644, Train_Accuracy: 97.51%, Time: 45.61 seconds
+Test_Loss: 0.2038, Test_Accuracy: 92.97%, Time: 9.13 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[1448  156]
+ [  69 1527]]
+  PiT Trial-2 | Train Acc Mean: 96.04, Std: 1.27 | Loss Mean: 0.1005, Std: 0.0290
+
+ 3/3
+Epoch [1/5], Train_Loss: 0.0506, Train_Accuracy: 98.03%, Time: 45.66 seconds
+Epoch [2/5], Train_Loss: 0.0481, Train_Accuracy: 98.15%, Time: 45.83 seconds
+Epoch [3/5], Train_Loss: 0.0410, Train_Accuracy: 98.45%, Time: 45.73 seconds
+Epoch [4/5], Train_Loss: 0.0389, Train_Accuracy: 98.48%, Time: 45.26 seconds
+Epoch [5/5], Train_Loss: 0.0276, Train_Accuracy: 99.02%, Time: 45.56 seconds
+Test_Loss: 0.2219, Test_Accuracy: 93.78%, Time: 8.72 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[1517   87]
+ [ 112 1484]]
+  PiT Trial-3 | Train Acc Mean: 98.43, Std: 0.34 | Loss Mean: 0.0412, Std: 0.0081
+
+=== DEiT Model ===
+
+ 1/3
+Epoch [1/5], Train_Loss: 0.6975, Train_Accuracy: 56.72%, Time: 47.13 seconds
+Epoch [2/5], Train_Loss: 0.6676, Train_Accuracy: 59.20%, Time: 45.19 seconds
+Epoch [3/5], Train_Loss: 0.6537, Train_Accuracy: 61.42%, Time: 47.46 seconds
+Epoch [4/5], Train_Loss: 0.6133, Train_Accuracy: 66.45%, Time: 46.26 seconds
+Epoch [5/5], Train_Loss: 0.5643, Train_Accuracy: 70.36%, Time: 46.66 seconds
+Test_Loss: 0.6567, Test_Accuracy: 65.72%, Time: 9.51 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[ 942  662]
+ [ 435 1161]]
+  DEiT Trial-1 | Train Acc Mean: 62.83, Std: 4.94 | Loss Mean: 0.6393, Std: 0.0463
+
+ 2/3
+Epoch [1/5], Train_Loss: 0.4564, Train_Accuracy: 77.80%, Time: 46.92 seconds
+Epoch [2/5], Train_Loss: 0.3594, Train_Accuracy: 83.60%, Time: 47.41 seconds
+Epoch [3/5], Train_Loss: 0.3001, Train_Accuracy: 86.77%, Time: 47.52 seconds
+Epoch [4/5], Train_Loss: 0.2191, Train_Accuracy: 90.66%, Time: 46.14 seconds
+Epoch [5/5], Train_Loss: 0.1741, Train_Accuracy: 92.73%, Time: 45.67 seconds
+Test_Loss: 1.0166, Test_Accuracy: 67.66%, Time: 9.48 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[1101  503]
+ [ 532 1064]]
+  DEiT Trial-2 | Train Acc Mean: 86.31, Std: 5.30 | Loss Mean: 0.3018, Std: 0.1004
+
+ 3/3
+Epoch [1/5], Train_Loss: 0.1346, Train_Accuracy: 94.80%, Time: 45.69 seconds
+Epoch [2/5], Train_Loss: 0.1101, Train_Accuracy: 95.81%, Time: 45.69 seconds
+Epoch [3/5], Train_Loss: 0.0935, Train_Accuracy: 96.45%, Time: 46.98 seconds
+Epoch [4/5], Train_Loss: 0.0768, Train_Accuracy: 97.11%, Time: 47.14 seconds
+Epoch [5/5], Train_Loss: 0.0826, Train_Accuracy: 97.00%, Time: 47.37 seconds
+Test_Loss: 1.5762, Test_Accuracy: 64.09%, Time: 8.78 seconds
+Labels: (3200,), Predictions: (3200,)
+
+ Confusion Matrix:  [[ 771  833]
+ [ 316 1280]]
+  DEiT Trial-3 | Train Acc Mean: 96.24, Std: 0.85 | Loss Mean: 0.0995, Std: 0.0209
